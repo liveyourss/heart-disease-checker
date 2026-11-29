@@ -1,0 +1,28 @@
+Heart Disease Prediction Model
+================================
+Dataset rows: 500
+Training rows: 400
+Test rows: 100
+
+Held-out test metrics:
+Accuracy: 0.540
+Precision: 0.556
+Recall: 0.660
+Specificity: 0.404
+F1 score: 0.603
+ROC AUC: 0.518
+
+Confusion matrix:
+TN=19 FP=28 FN=18 TP=35
+
+Largest standardized coefficients:
+smoker: +0.2492
+age: -0.1665
+blood_pressure: -0.1604
+bmi: +0.0989
+physical_activity: +0.0843
+family_history: +0.0744
+sex: +0.0354
+cholesterol: -0.0346
+stress_level: +0.0228
+diabetes: -0.0101
